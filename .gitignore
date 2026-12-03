@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.mp4
+*.webm
+demo/raw/
+coverage/
+.DS_Store
